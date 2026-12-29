@@ -1,0 +1,2 @@
+{"name":"Мой 2027","short_name":"Мой 2027","description":"Сон, вода, настроение, движение, близкие, дела и покупки — офлайн","lang":"ru","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#C84FD6","theme_color":"#C04FD8",
+"icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
